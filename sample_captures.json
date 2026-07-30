@@ -1,0 +1,27 @@
+[
+  {
+    "source_type": "note",
+    "title": "Project kickoff",
+    "content": "Started the SecondSelf project and defined the first milestone."
+  },
+  {
+    "source_type": "note",
+    "title": "Research notes",
+    "content": "Explored local-first personal knowledge systems and Streamlit as the UI layer."
+  },
+  {
+    "source_type": "note",
+    "title": "Architecture ideas",
+    "content": "Captured the ingest, storage, intelligence, graph, and presentation layers."
+  },
+  {
+    "source_type": "note",
+    "title": "Weekly review",
+    "content": "Reviewed the plan for capturing notes, links, and files in one workflow."
+  },
+  {
+    "source_type": "note",
+    "title": "Implementation milestone",
+    "content": "Implemented the initial capture module and raw storage pipeline."
+  }
+]

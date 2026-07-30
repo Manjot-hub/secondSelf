@@ -1,0 +1,34 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local/generated runtime artifacts
+*.log
+*.db
+*.sqlite3
+
+# Project data artifacts
+/data/raw/*
+/data/wiki/*
+/data/metadata/*
+
+# Large or local-only documents
+*.pdf
